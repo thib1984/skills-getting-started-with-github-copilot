@@ -74,6 +74,38 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.participants-section {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border: 1px solid #dbe4ff;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #f3f6ff, #fff);
+}
+
+.participants-section h5 {
+  margin-bottom: 8px;
+  color: #1a237e;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.participant-list {
+  display: grid;
+  gap: 6px;
+  padding-left: 20px;
+  color: #374151;
+}
+
+.participant-list li::marker {
+  color: #5265c4;
+}
+
+.participant-list .no-participants {
+  color: #6b7280;
+  font-style: italic;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
